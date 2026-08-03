@@ -1,0 +1,13 @@
+{
+  "session_abc": {
+    "language": "English",
+    "greeted": true
+  },
+  "session_new": {
+    "greeted": true
+  },
+  "session_case": {
+    "language": "urdu",
+    "greeted": true
+  }
+}
